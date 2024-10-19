@@ -238,8 +238,8 @@ Por fim o arquivo **pom.xml**:
 Projeto pronto? É hora de executar e experimentar os endpoints com Postman. <br>
 Não conhece o Postman, lhe convido para acessar o [Curso Testando APIs do Zero de Vinícius Pessoni](https://youtu.be/8KsDpCpUPqI?si=HZfBZAteeDso260N)<br>
 
-1. Criando novos produtos
-
+1. Criando novos produtos <br>
+![criando-novo-produto-com-post](https://drive.google.com/file/d/1F5zxBUTPbk72RqOJf-jRkM9nElbNmG-o/view?usp=sharing)<br>
 2. Pesquisando a lista de produtos
 3. Pesquisando um produto por id
 4. Atualizando os dados de um produto
