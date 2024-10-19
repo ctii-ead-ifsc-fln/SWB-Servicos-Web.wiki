@@ -1,4 +1,5 @@
-# API REST com CRUD em memória <br><b><b><b>[voltar para home](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki)<br>
+[voltar para home](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki)<br>
+# API REST com CRUD em memória <br>
 Este projeto visa apresentar a estrutura do projeto para uma aplicação REST atender requisições CRUD de uma entidade. Para fins de demonstração o projeto apenas contempla as operações em uma List na memória e não envolve ainda acesso a banco de dados.<br>
 O projeto foi desenvolvido na IDE STS com Maven e usa as seguintes dependências: **Spring Web**, **DevTools** e **Lombok**.
 
