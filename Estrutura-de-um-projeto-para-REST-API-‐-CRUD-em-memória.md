@@ -239,11 +239,19 @@ Projeto pronto? É hora de executar e experimentar os endpoints com Postman. <br
 Não conhece o Postman, lhe convido para acessar o [Curso Testando APIs do Zero de Vinícius Pessoni](https://youtu.be/8KsDpCpUPqI?si=HZfBZAteeDso260N)<br>
 
 1. Criando novos produtos <br>
-[criando-novo-produto-com-post](https://drive.google.com/file/d/1F5zxBUTPbk72RqOJf-jRkM9nElbNmG-o/view?usp=sharing)<br>
-2. Pesquisando a lista de produtos
-3. Pesquisando um produto por id
-4. Atualizando os dados de um produto
-5. Removendo um produto por id
+[criando-novo-produto-com-post](https://drive.google.com/file/d/17m-CgVR5q8SnuIdgn8iTAt0ZIX_W3u4I/view?usp=sharing)<br>
+
+2. Pesquisando a lista de produtos <br>
+[pesquisando-todos-produtos-com-get](https://drive.google.com/file/d/1-uh2zWofZZQ_X3zgV8Pi7BZWoq5fuuqq/view?usp=sharing)<br>
+
+3. Pesquisando um produto por id<br>
+[pesquisando-produto-por-id-com-get](https://drive.google.com/file/d/1aHzVkbAx6jvOZqCuvMWhoLYKuFhzEYg1/view?usp=sharing)<br>
+
+4. Atualizando os dados de um produto<br>
+[atualizando-produto-com-put](https://drive.google.com/file/d/1Iz6X1tCFjwU_3YPM_HosRSPQ3bS15ZWk/view?usp=sharing)<br>
+
+5. Removendo um produto por id<br>
+[removendo-produto-com-delete](https://drive.google.com/file/d/1O4_ZZYVOq_HtJpYYM0qBYEMufYrLuezh/view?usp=sharing)<br>
 
 
 
