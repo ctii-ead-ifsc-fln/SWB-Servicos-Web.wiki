@@ -235,6 +235,15 @@ Por fim o arquivo **pom.xml**:
 
 ```
 
-Projeto pronto? É hora de executar e experimentar os endpoints com Postman.
-[Curso Testando APIs do Zero - Vinícius Pessoni](https://youtu.be/8KsDpCpUPqI?si=HZfBZAteeDso260N)
+Projeto pronto? É hora de executar e experimentar os endpoints com Postman. <br>
+Não conhece o Postman, lhe convido para acessar o [Curso Testando APIs do Zero de Vinícius Pessoni](https://youtu.be/8KsDpCpUPqI?si=HZfBZAteeDso260N)<br>
+
+1. Criando novos produtos
+
+2. Pesquisando a lista de produtos
+3. Pesquisando um produto por id
+4. Atualizando os dados de um produto
+5. Removendo um produto por id
+
+
 
