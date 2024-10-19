@@ -234,3 +234,7 @@ Por fim o arquivo **pom.xml**:
 </project>
 
 ```
+
+Projeto pronto? É hora de executar e experimentar os endpoints com Postman.
+[Curso Testando APIs do Zero - Vinícius Pessoni](https://youtu.be/8KsDpCpUPqI?si=HZfBZAteeDso260N)
+
