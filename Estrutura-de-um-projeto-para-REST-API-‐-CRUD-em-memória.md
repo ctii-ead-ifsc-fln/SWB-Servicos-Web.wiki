@@ -8,7 +8,7 @@ Este projeto visa apresentar a estrutura do projeto para uma aplicação REST at
 * **domain** - classes de domínio (classe Produto) - entidade de negócio, faz parte  do **model** no padrão MVC.
 * **service** - classes de serviço para atender requisições do controller (ProdutoService) - é onde estão contidos os métodos para CRUD na Lista. Também faz parte do **model** no padrão MVC para a API.<br>
 
-A seguir a classe com método _**main**_ responsável por iniciar a aplicação.
+A seguir a classe com método _**main**_ responsável por iniciar a aplicação. <br>
 `
 package br.edu.ifsc.fln;
 
