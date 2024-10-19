@@ -8,7 +8,7 @@ Este projeto visa apresentar a estrutura do projeto para uma aplicação REST at
 * **domain** - classes de domínio (classe Produto) - entidade de negócio, faz parte  do **model** no padrão MVC.
 * **service** - classes de serviço para atender requisições do controller (ProdutoService) - é onde estão contidos os métodos para CRUD na Lista. Também faz parte do **model** no padrão MVC para a API.<br>
 
-A seguir a classe com método _**main**_ responsável por iniciar a aplicação. <br>
+A seguir a classe **ProdutoCrudMemoriaApiApplication** com método _**main**_ responsável por iniciar a aplicação. <br>
 ```java
 package br.edu.ifsc.fln;
 
@@ -23,4 +23,28 @@ public class ProdutoCrudMemoriaApiApplication {
 	}
 
 }
+```
+
+A classe de domínio **Produto** com uso do framework **Lombok**.
+(Acesse as aqui as instruções para configurar o Lombok no STS.)[https://ia-tec-development.medium.com/lombok-como-instalar-na-spring-tool-suite-4-ide-48defb1d0eb9]
+```java
+package br.edu.ifsc.fln.domain;
+
+import java.math.BigDecimal;
+
+import lombok.Getter;
+import lombok.Setter;
+
+
+//instruções para instação lombok - https://ia-tec-development.medium.com/lombok-como-instalar-na-spring-tool-suite-4-ide-48defb1d0eb9
+@Getter
+@Setter
+public class Produto {
+	private int id;
+	private String nome;
+	private String descricao;
+	private BigDecimal valor;
+	private int quantidade;
+}
+
 ```
