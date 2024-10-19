@@ -26,7 +26,7 @@ public class ProdutoCrudMemoriaApiApplication {
 ```
 
 A classe de domínio **Produto** com uso do framework **Lombok**.
-(Acesse as aqui as instruções para configurar o Lombok no STS.)[https://ia-tec-development.medium.com/lombok-como-instalar-na-spring-tool-suite-4-ide-48defb1d0eb9]
+[Acesse as aqui as instruções para configurar o Lombok no STS.](https://ia-tec-development.medium.com/lombok-como-instalar-na-spring-tool-suite-4-ide-48defb1d0eb9)
 ```java
 package br.edu.ifsc.fln.domain;
 
