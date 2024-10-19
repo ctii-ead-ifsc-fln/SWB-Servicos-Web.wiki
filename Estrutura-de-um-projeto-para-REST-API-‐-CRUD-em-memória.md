@@ -251,7 +251,7 @@ Não conhece o Postman, lhe convido para acessar o [Curso Testando APIs do Zero 
 [atualizando-produto-com-put](https://drive.google.com/file/d/1Iz6X1tCFjwU_3YPM_HosRSPQ3bS15ZWk/view?usp=sharing)<br>
 
 5. Removendo um produto por id<br>
-[removendo-produto-com-delete](https://drive.google.com/file/d/1O4_ZZYVOq_HtJpYYM0qBYEMufYrLuezh/view?usp=sharing)<br>
+![removendo-produto-com-delete](https://drive.google.com/file/d/1O4_ZZYVOq_HtJpYYM0qBYEMufYrLuezh/view?usp=sharing)<br>
 
 
 
