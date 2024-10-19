@@ -2,7 +2,7 @@
 Este projeto visa apresentar a estrutura do projeto para uma aplicação REST atender requisições CRUD de uma entidade. Para fins de demonstração o projeto apenas contempla as operações em uma List na memória e não envolve ainda acesso a banco de dados.<br>
 O projeto foi desenvolvido na IDE STS com Maven e usa as seguintes dependências: **Spring Web**, **DevTools** e **Lombok**.
 
-**Nome do projeto:** **** <br>
+**Nome do projeto:** [produto-crud-memoria-api](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/produto-crud-memoria-api) <br>
 
 **Pacotes do projeto:** <br>
 * **controller** - controller da API REST (classe ProdutoController) - atende ao **controller** no padrão MVC.
