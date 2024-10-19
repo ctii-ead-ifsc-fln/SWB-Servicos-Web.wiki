@@ -9,7 +9,8 @@ Este projeto visa apresentar a estrutura do projeto para uma aplicação REST at
 * **service** - classes de serviço para atender requisições do controller (ProdutoService) - é onde estão contidos os métodos para CRUD na Lista. Também faz parte do **model** no padrão MVC para a API.<br>
 
 A seguir a classe com método _**main**_ responsável por iniciar a aplicação. <br>
-`package br.edu.ifsc.fln;
+```java
+package br.edu.ifsc.fln;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -22,20 +23,4 @@ public class ProdutoCrudMemoriaApiApplication {
 	}
 
 }
-`
-
-`package br.edu.ifsc.fln;
-
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-
-@SpringBootApplication
-public class ProdutoCrudMemoriaApiApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(ProdutoCrudMemoriaApiApplication.class, args);
-	}
-
-}
-
-`
+```
