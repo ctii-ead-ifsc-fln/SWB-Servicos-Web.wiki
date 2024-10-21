@@ -19,7 +19,8 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [Projeto Web API - CRUD em memória](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki/Estrutura-de-um-projeto-para-REST-API-%E2%80%90-CRUD-em-mem%C3%B3ria)<br>
 
 ## Persistência de dados em banco de dados<br>
-[estoque-api-04-mor-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-04-mor-categoria) - Projeto com as declarações para mapeamento objeto-relacional da entidade Categoria. O projeto contempla uma pesquisa JPQL de todos os registros da tabela Categoria da base de dados a partir do Controller.
+[estoque-api-04-mor-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-04-mor-categoria) - Projeto com as declarações para mapeamento objeto-relacional da entidade Categoria. O projeto contempla uma pesquisa JPQL de todos os registros da tabela Categoria da base de dados a partir do Controller.<br>
+[estoque-api-05-repository-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-05-repository-categoria) - Neste projeto foi implementado CategoriaRepository, o padrão repository do SDJPA para a entidade Categoria. Também foi declarada a propriedade **spring.jpa.show-sql=true** para visualizar as instruções SQL no console da IDE durante a execução do projeto. Na classe **CategoriaController** foi declarado um objeto **CategoriaRepository** para usar as implementações de _repository_.
 
 
 
