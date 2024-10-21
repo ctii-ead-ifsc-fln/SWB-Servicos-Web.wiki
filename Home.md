@@ -18,7 +18,9 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 ## Simulando Persistência de dados - um exemplo CRUD com dados em memória <br>
 [Projeto Web API - CRUD em memória](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki/Estrutura-de-um-projeto-para-REST-API-%E2%80%90-CRUD-em-mem%C3%B3ria)<br>
 
-## Persistência de dados em banco de dados
+## Persistência de dados em banco de dados<br>
+[estoque-api-04-mor-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-04-mor-categoria) - Projeto com as declarações para mapeamento objeto-relacional da entidade Categoria. O projeto contempla uma pesquisa JPQL de todos os registros da tabela Categoria da base de dados a partir do Controller.
+
 
 
 
