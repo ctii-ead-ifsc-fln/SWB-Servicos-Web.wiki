@@ -20,7 +20,9 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 
 ## Persistência de dados em banco de dados<br>
 [estoque-api-04-mor-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-04-mor-categoria) - Projeto com as declarações para mapeamento objeto-relacional da entidade Categoria. O projeto contempla uma pesquisa JPQL de todos os registros da tabela Categoria da base de dados a partir do Controller.<br>
-[estoque-api-05-repository-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-05-repository-categoria) - Neste projeto foi implementado CategoriaRepository, o padrão repository do SDJPA para a entidade Categoria. Também foi declarada a propriedade **spring.jpa.show-sql=true** para visualizar as instruções SQL no console da IDE durante a execução do projeto. Na classe **CategoriaController** foi declarado um objeto **CategoriaRepository** para usar as implementações de _repository_.
+[estoque-api-05-repository-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-05-repository-categoria) - Neste projeto foi implementado CategoriaRepository, o padrão repository do SDJPA para a entidade Categoria. Também foi declarada a propriedade **spring.jpa.show-sql=true** para visualizar as instruções SQL no console da IDE durante a execução do projeto. Na classe **CategoriaController** foi declarado um objeto **CategoriaRepository** para usar as implementações de _repository_.<br>
+[estoque-api-06-repository-pesquisa-id](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-06-repository-pesquisa-id#:~:text=05%2Drepository%2Dcategoria-,estoque%2Dapi%2D06%2Drepository%2Dpesquisa%2Did,-.mvn/wrapper) - Neste projeto é abordado o uso de Query Methods do SDJPA. É realizada uma pesquisa de todos os registros por meio do método **findById**.
+
 
 
 
