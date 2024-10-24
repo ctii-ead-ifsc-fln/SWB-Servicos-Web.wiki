@@ -25,6 +25,7 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-07-repository-pesquisa-descricao](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-07-repository-pesquisa-descricao#:~:text=repository%2Dpesquisa%2Did-,estoque%2Dapi%2D07%2Drepository%2Dpesquisa%2Ddescricao,-.mvn/wrapper) - Nesse projeto uma demonstração da implementação de métodos personalizados na classe **CategoriaRepository** para pesquisa usando **Query Methods** (**findByDescricao**).<br>
 [estoque-api-08-repository-insert](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-08-repository-insert) - Esta etapa do projeto contempla a implementação de um método para salvar objeto Categoria no banco de dados por meio de _repository_. É utilizado **@PostMapping** para mapeamento de requisição HTTP POST.<br>
 [estoque-api-09-repository-update-put](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-09-repository-update-put) - Implementação do método **atualizar** na classe **CategoriaController** e mapeamento da requisição HTTP PUT por meio de **@PutMapping**.<br>
+[estoque-api-10-repository-delete](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-10-repository-delete) - Implementação do método **remover** na classe **CategoriaController** e mapeamento HTTP DELETE por meio de **DeleteMapping**. A remoção de um registro se dá por meio do id da categoria.
 
 
 
