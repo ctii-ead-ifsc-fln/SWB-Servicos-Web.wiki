@@ -24,7 +24,7 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-06-repository-pesquisa-id](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-06-repository-pesquisa-id#:~:text=05%2Drepository%2Dcategoria-,estoque%2Dapi%2D06%2Drepository%2Dpesquisa%2Did,-.mvn/wrapper) - Neste projeto é abordado o uso de Query Methods do SDJPA. É realizada uma pesquisa de todos os registros por meio do método **findById**. <br>
 [estoque-api-07-repository-pesquisa-descricao](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-07-repository-pesquisa-descricao#:~:text=repository%2Dpesquisa%2Did-,estoque%2Dapi%2D07%2Drepository%2Dpesquisa%2Ddescricao,-.mvn/wrapper) - Nesse projeto uma demonstração da implementação de métodos personalizados na classe **CategoriaRepository** para pesquisa usando **Query Methods** (**findByDescricao**).<br>
 [estoque-api-08-repository-insert](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-08-repository-insert) - Esta etapa do projeto contempla a implementação de um método para salvar objeto Categoria no banco de dados por meio de _repository_. É utilizado **@PostMapping** para mapeamento de requisição HTTP POST.<br>
-
+[estoque-api-09-repository-update-put](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-09-repository-update-put) - Implementação do método **atualizar** na classe **CategoriaController** e mapeamento da requisição HTTP PUT por meio de **@PutMapping**.<br>
 
 
 
