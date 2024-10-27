@@ -30,6 +30,8 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-12-mor-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-12-mor-produto) - Neste projeto foi criada a classe Produto com as anotações para o MOR. <br>
 [estoque-api-13-repository-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-13-repository-produto) - Implementação da Interface **ProdutoRepository** e do controller **ProdutoController** declarados como componentes Spring (_**@Repository**_ e _**@RestController**_) com o método listar declarado como endpoint para listar todos os produtos.<br>
 [estoque-api-14-repository-produto-pesquisa-id](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-14-repository-produto-pesquisa-id) - Implementação do método para pesquisar produto por id (**findById**) para requisição HTTP GET. <br>
+[estoque-api-15-repository-produto-insert](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-15-repository-produto-insert) - Implementação de um método para salvar objeto Produto associado a uma Categoria no banco de dados por meio de _repository_. É utilizado **@PostMapping** para mapeamento de requisição HTTP POST.<br>
+[estoque-api-16-repository-produto-insert2](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-16-repository-produto-insert2) - O projeto anterior foi melhorado para fazer uma busca imediata da categoria associada ao produto, de modo a preencher os dados da categoria associada ao produto, evitando que os valores dos atributos desta entidade, exceto id, permaneçam nulos no retorno. <br>
 
 
 
