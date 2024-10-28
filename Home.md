@@ -33,7 +33,8 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-15-repository-produto-insert](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-15-repository-produto-insert) - Implementação de um método para salvar objeto Produto associado a uma Categoria no banco de dados por meio de _repository_. É utilizado **@PostMapping** para mapeamento de requisição HTTP POST.<br>
 [estoque-api-16-repository-produto-insert2](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-16-repository-produto-insert2) - O projeto anterior foi melhorado para fazer uma busca imediata da categoria associada ao produto, de modo a preencher os dados da categoria associada ao produto, evitando que os valores dos atributos desta entidade, exceto id, permaneçam nulos no retorno. <br>
 [estoque-api-17-repository-produto-update](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-17-repository-produto-update) - Implementação do _**endpoint**_ para atualização de dados do Produto.<br>
-[estoque-api-18-repository-produto-delete](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-18-repository-produto-delete) - _**endpoint**_ para remoção de produtos.
+[estoque-api-18-repository-produto-delete](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-18-repository-produto-delete) - _**endpoint**_ para remoção de produtos.<br>
+[estoque-api-19-migration-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-19-migration-fornecedor) - Implementação do script sql _**V005__create_table_fornecedor_alter_produto.sql**_ para Flyway migration.<br>
 
 
 
