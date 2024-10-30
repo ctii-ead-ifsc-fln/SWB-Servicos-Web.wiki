@@ -35,6 +35,8 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-17-repository-produto-update](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-17-repository-produto-update) - Implementação do _**endpoint**_ para atualização de dados do Produto.<br>
 [estoque-api-18-repository-produto-delete](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-18-repository-produto-delete) - _**endpoint**_ para remoção de produtos.<br>
 [estoque-api-19-migration-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-19-migration-fornecedor) - Implementação do script sql _**V005__create_table_fornecedor_alter_produto.sql**_ para Flyway migration.<br>
+[estoque-api-20-mor-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-20-mor-fornecedor) - Mapeamento Objeto-Relacional bidirecional _**@ManyToOne**_ e _**@OneToMany**_. <br>
+[estoque-api-21-repository-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-21-repository-fornecedor) - Implementação das classes **FornecedorRepository** e **FornecedorController**. <br>
 
 
 
