@@ -39,7 +39,7 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-21-repository-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-21-repository-fornecedor) - Implementação das classes **FornecedorRepository** e **FornecedorController**. <br>
 [estoque-api-22-repository-fornecedor-pesquisa-id](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-22-repository-fornecedor-pesquisa-id) - Neste projeto a implementação do _**endpoint**_ para pesquisar fornecedor por id.<br>
 [estoque-api-23-repository-fornecedor-crud](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-23-repository-fornecedor-crud) - Neste projeto você vai encontrar, na classe **FornecedorController**, a implementação dos _**endpoints**_ para inserção, atualização e exclusão de fornecedor.<br>
-(estoque-api-24-migration-estoque)[https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-24-migration-estoque] - Flyway migration para a criação da tabela Estoque.<br>
+[estoque-api-24-migration-estoque](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-24-migration-estoque) - Flyway migration para a criação da tabela Estoque.<br>
 
 
 
