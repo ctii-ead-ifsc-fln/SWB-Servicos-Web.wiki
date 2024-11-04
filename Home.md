@@ -19,7 +19,6 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [Projeto Web API - CRUD em memória](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki/Estrutura-de-um-projeto-para-REST-API-%E2%80%90-CRUD-em-mem%C3%B3ria)<br>
 
 ## Persistência de dados em banco de dados<br>
-### teste
 ### Script de criação do banco de dados para quem não for utilizar Flyway
 [estoque-api-script-banco-de-dados](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-script-banco-de-dados) <br>
 
