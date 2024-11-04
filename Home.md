@@ -51,6 +51,8 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-25-mor-estoque-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-25-mor-estoque-produto) - Implementação da classe **Estoque**, **enum ESituacao** e ajustes na classe **Produto**, todas do pacote **domain**, com as anotações de mapeamento objeto-relacional do SDJPA. <br>
 [estoque-api-26-estoque-movimentacao](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-26-estoque-movimentacao) - endpoints na classe **ProdutoController** para movimentação de estoque. Métodos _**reporEstqoue**_ e _**retirarEstoque**_.<br>
 
+### [Link de acesso](https://api.postman.com/collections/11465375-7d9ed30f-ac8a-4464-9b9d-01e2ecbfd2f7?access_key=PMAT-01JBWRRWH6PPQ55YK4AT3MVVHJ) a collection estoque-api - no Postman 
+
 
 
 
