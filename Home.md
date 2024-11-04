@@ -20,10 +20,10 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 
 ## Persistência de dados em banco de dados<br>
 ### teste
-###Script de criação do banco de dados para quem não for utilizar Flyway###
+### Script de criação do banco de dados para quem não for utilizar Flyway
 [estoque-api-script-banco-de-dados](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-script-banco-de-dados) <br>
 
-###Projetos para CRUD de Categoria###
+### Projetos para CRUD de Categoria
 [estoque-api-04-mor-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-04-mor-categoria) - Projeto com as declarações para mapeamento objeto-relacional da entidade Categoria. O projeto contempla uma pesquisa JPQL de todos os registros da tabela Categoria da base de dados a partir do Controller.<br>
 [estoque-api-05-repository-categoria](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-05-repository-categoria) - Neste projeto foi implementado CategoriaRepository, o padrão repository do SDJPA para a entidade Categoria. Também foi declarada a propriedade **spring.jpa.show-sql=true** para visualizar as instruções SQL no console da IDE durante a execução do projeto. Na classe **CategoriaController** foi declarado um objeto **CategoriaRepository** para usar as implementações de _repository_.<br>
 [estoque-api-06-repository-pesquisa-id](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-06-repository-pesquisa-id#:~:text=05%2Drepository%2Dcategoria-,estoque%2Dapi%2D06%2Drepository%2Dpesquisa%2Did,-.mvn/wrapper) - Neste projeto é abordado o uso de Query Methods do SDJPA. É realizada uma pesquisa de categoria por id por meio do método **findById**. <br>
@@ -31,7 +31,7 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-08-repository-insert](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-08-repository-insert) - Esta etapa do projeto contempla a implementação de um método para salvar objeto Categoria no banco de dados por meio de _repository_. É utilizado **@PostMapping** para mapeamento de requisição HTTP POST.<br>
 [estoque-api-09-repository-update-put](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-09-repository-update-put) - Implementação do método **atualizar** na classe **CategoriaController** e mapeamento da requisição HTTP PUT por meio de **@PutMapping**.<br>
 [estoque-api-10-repository-delete](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-10-repository-delete) - Implementação do método **remover** na classe **CategoriaController** e mapeamento HTTP DELETE por meio de **DeleteMapping**. A remoção de um registro se dá por meio do id da categoria.<br>
-###Projetos para CRUD de Produto###
+### Projetos para CRUD de Produto
 [estoque-api-11-migration-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-11-migration-produto) - Neste projeto foi criado um script para criar a tabela [Produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-11-migration-produto/src/main/resources/db/migration/V004__create_table_produto.sql) com **flyway**. _Destaque_: O flyway tem mostrado uma falha ao executar o script, portanto, foi necessário inserir o método **_cleanMigrationStrategy()_** na classe [EstoqueApiApplication.java](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-11-migration-produto/src/main/java/br/edu/ifsc/fln/vendas/EstoqueApiApplication.java) [Fonte da solução](https://stackoverflow.com/questions/37462550/flyway-repair-with-spring-boot). <br>
 [estoque-api-12-mor-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-12-mor-produto) - Neste projeto foi criada a classe Produto com as anotações para o MOR. <br>
 [estoque-api-13-repository-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-13-repository-produto) - Implementação da Interface **ProdutoRepository** e do controller **ProdutoController** declarados como componentes Spring (_**@Repository**_ e _**@RestController**_) com o método listar declarado como endpoint para listar todos os produtos.<br>
@@ -41,13 +41,13 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-17-repository-produto-update](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-17-repository-produto-update) - Implementação do _**endpoint**_ para atualização de dados do Produto.<br>
 [estoque-api-18-repository-produto-delete](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-18-repository-produto-delete) - _**endpoint**_ para remoção de produtos.<br>
 
-###Projetos para CRUD de Fornecedor###
+### Projetos para CRUD de Fornecedor
 [estoque-api-19-migration-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-19-migration-fornecedor) - Implementação do script sql _**V005__create_table_fornecedor_alter_produto.sql**_ para Flyway migration.<br>
 [estoque-api-20-mor-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-20-mor-fornecedor) - Mapeamento Objeto-Relacional bidirecional _**@ManyToOne**_ e _**@OneToMany**_. <br>
 [estoque-api-21-repository-fornecedor](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-21-repository-fornecedor) - Implementação das classes **FornecedorRepository** e **FornecedorController**. <br>
 [estoque-api-22-repository-fornecedor-pesquisa-id](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-22-repository-fornecedor-pesquisa-id) - Neste projeto a implementação do _**endpoint**_ para pesquisar fornecedor por id.<br>
 [estoque-api-23-repository-fornecedor-crud](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-23-repository-fornecedor-crud) - Neste projeto você vai encontrar, na classe **FornecedorController**, a implementação dos _**endpoints**_ para inserção, atualização e exclusão de fornecedor.<br>
-###Projetos para controle e movimentação do Estoque###
+### Projetos para controle e movimentação do Estoque
 [estoque-api-24-migration-estoque](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-24-migration-estoque) - Flyway migration para a criação da tabela Estoque.<br>
 [estoque-api-25-mor-estoque-produto](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-25-mor-estoque-produto) - Implementação da classe **Estoque**, **enum ESituacao** e ajustes na classe **Produto**, todas do pacote **domain**, com as anotações de mapeamento objeto-relacional do SDJPA. <br>
 [estoque-api-26-estoque-movimentacao](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-26-estoque-movimentacao) - endpoints na classe **ProdutoController** para movimentação de estoque. Métodos _**reporEstqoue**_ e _**retirarEstoque**_.<br>
