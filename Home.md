@@ -53,6 +53,7 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-27-lombok](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-27-lombok) - Aplicação do projeto _**Lombok**_ para criação de códigos _**boilerplate**_.<br>
 [estoque-api-28-request-mapping](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-28-request-mapping) - Uso da anotação _**@RequestMapping**_ para otimizar as declarações de mapeamentos dos _**endpoints**_ da API (**GetMapping, PutMapping, PostMapping, DeleteMapping,...**). <br>
 [estoque-api-29-jakarta-bean-validation](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-29-jakarta-bean-validation) - Aplicação do Jakarta Bean Validation nas classes de domínio _**(@NotBlank, @NotNull, @Size, @Email, etc.)**_ e uso de _**@Valid**_ nas classes controllers. <br>
+[estoque-api-30-exceptions](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-30-exceptions) - Criação do pacote _**exceptions**_ e da classe _**NegocioEstoqueException**_ para o tratamento de exceções personalizadas. Neste caso, o tratamento para evitar que o mesmo email seja utilizado por **fornecedores** diferentes.<br>
 
 
 
