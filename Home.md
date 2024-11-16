@@ -64,6 +64,10 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 [estoque-api-34-documentacao-swagger](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-34-documentacao-swagger) - Aplicação de [Swagger](https://swagger.io/) para documentação e testes dos _**endpoints**_ da API. Para fins de demonstração, apenas a classe **ProdutoController** foi anotada com declarações **Swagger**. No entanto, mesmo aquelas não anotadas tem a documentação gerada automaticamente, porém, com um nível de detalhamento menor. O uso de **Swagger** no projeto requer a adição de uma dependência no arquivo _**pom.xml**_.<br>
 [estoque-api-35-spring-security](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-35-spring-security) - Aplicando **Spring Security** para segurança da API. A classe **SecurityConfig**, além da adição da dependência no _**pom.xml**_, foi implementada para configurar filtros de recursos que devem ser autorizados e também de usuário e senha (_hard coded_) para requisição.<br>
 
+## Projetos back-end para expor a API e front-end para consumir - CRUD de Fornecedores
+[estoque-api-36-cors-config-back-end](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-36-cors-config-back-end) - Projeto back-end com configuração CORS para ser consumido por uma aplicação web (front-end) para CRUD de **Fornecedores**. CORS deve ser configurado para que a API possa responder requisições de aplicações (do navegador) originadas de um determinado número de porta (neste caso a 8080, considerando que a API está respondendo na 8081). A configuração foi realizada na classe **FornecedorController** (_@CrossOrigin(origins = "http://localhost:8080")_) e a classe **WebConfig** que foi implementada com a instrução _allowedOrigins("http://localhost:8080")_. <br>
+[estoque-api-37-front-end-app](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-37-front-end-app) - Projeto front-end desenvolvido no **STS** configurado para executar na porta **8080**. Os arquivos front (HTML, CSS e JS) estão na pasta _**static**_ do projeto.<br>
+
 
 
 
