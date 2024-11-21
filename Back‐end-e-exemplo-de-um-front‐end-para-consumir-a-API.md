@@ -43,12 +43,12 @@ No comando acima o server do **front-end** vai iniciar na porta **9090**.
 Com o server do **front-end** em execução, agora você pode iniciar as requisições para **CRUD de Fornecedores** a partir do seu navegador favorito. <br>
 **Formas de iniciar a aplicação no navegador:**
 **1) se você iniciou o server do **back-end** usando a porta padrão **8081**, basta requisitar na barra de endereço do seu navegador a seguinte URL: <br>
-`localhost:9090` <b> onde, 9090 é número da porta usada para iniciar o servidor do **front-end**, ou <br>
-`localhost:8080` <b> caso tenha iniciado o server na porta padrão.
+`localhost:9090` onde, 9090 é número da porta usada para iniciar o servidor do **front-end**, ou <br>
+`localhost:8080` caso tenha iniciado o server na porta padrão. <br>
 
 **2) Se você iniciou o server do **back-end** em outra porta que **não tenha sido a 8081**, será necessário indicar o domínio em um parâmetro na URL da requisição: <br>
 `http://localhost:9090/?API_BASE_URL=http://localhost:9091` <br><br>
-Onde API_BASE_URL é uma variável para indicar o domínio do servidor. <br><br>
+Onde **API_BASE_URL** é uma variável para indicar o domínio do servidor. <br><br>
 
 
 
