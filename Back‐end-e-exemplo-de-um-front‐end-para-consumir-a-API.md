@@ -1,0 +1,28 @@
+[estoque-api-distribuicao-back-e-front-final](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-distribuicao-back-e-front-final)
+Esta pasta contem o script de banco de dados, arquivos jar para executar os projetos back-end e front-end pelo prompt de comando.
+
+## Script do banco de dados
+[db_estoque.sql](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/db_estoque.sql) - O projeto foi desenvolvido com MySQL 8, portanto, esse script deve ser executado no MySQL para criar o schema de banco e as respectivas tabelas. Para executar o projeto é necessário que o servidor de banco de dados esteja executando também.
+
+## Back-end
+[estoque-api-0.0.1.jar](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/estoque-api-0.0.1.jar) - Para executar o arquivo jar pelo prompt de comando é necessário ter o [Java instalado](http://) e as variáveis de ambiente para Java configuradas [Como configurar variáveis de ambiente para Java?](http://). <br>
+Pelo prompt de comando execute o seguinte comando: <br>
+**Para executar o projeto com as configurações padrão**  <br>
+java -jar estoque-api-0.0.1.jar <br>
+Na configuração padrão: <br>
+_Banco de dados_: <br>
+O nome do banco (schema): db_estoque <br>
+Usuário: root <br>
+Password: admin <br>
+_Porta do servidor_: <br>
+server.port=8081 <br><br>
+
+Com essas configuração o servidor é executado com domínio localhost:8081 <br>
+**Passando argumentos para inicializar o servidor** <br>
+java -jar estoque-api-0.0.1.jar --spring.datasource.username=root --spring.datasource.password=admin --server.port=9091 <br>
+
+No comando acima o servidor é iniciado na porta 9091 e são informadas as propriedades _username_ e _password_ para acessar o banco de dados (útil se você usa outro usuário e senha para autenticar o acesso).<br>
+
+## Front-end
+
+
