@@ -2,7 +2,7 @@
 Esta pasta contem o script de banco de dados, arquivos jar para executar os projetos back-end e front-end pelo prompt de comando.
 
 ## Script do banco de dados
-[db_estoque.sql](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/db_estoque.sql) - O projeto foi desenvolvido com MySQL 8, portanto, esse script deve ser executado no MySQL para criar o schema de banco e as respectivas tabelas. Para executar o projeto é necessário que o servidor de banco de dados esteja executando também.
+[db_estoque.sql](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/db_estoque.sql) - O projeto foi desenvolvido com MySQL 8, portanto, esse script deve ser executado no MySQL para criar o schema de banco e as respectivas tabelas. **Para executar o projeto é necessário que o servidor de banco de dados esteja executando também**.
 
 ## Back-end
 [estoque-api-0.0.1.jar](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/estoque-api-0.0.1.jar) - Para executar o arquivo jar pelo prompt de comando é necessário ter o [Java instalado](https://www.oracle.com/br/java/technologies/downloads/) e as variáveis de ambiente para Java configuradas. ([Como configurar variáveis de ambiente para Java?](https://youtu.be/QvPqGpe2pJs?si=w2Wl78ujrnqWADBW)). <br>
