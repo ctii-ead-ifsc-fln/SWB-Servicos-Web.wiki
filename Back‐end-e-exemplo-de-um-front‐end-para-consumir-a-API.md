@@ -8,7 +8,7 @@ Esta pasta contem o script de banco de dados, arquivos jar para executar os proj
 [estoque-api-0.0.1.jar](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/estoque-api-0.0.1.jar) - Para executar o arquivo jar pelo prompt de comando é necessário ter o [Java instalado](http://) e as variáveis de ambiente para Java configuradas [Como configurar variáveis de ambiente para Java?](http://). <br>
 Pelo prompt de comando execute o seguinte comando: <br>
 **Para executar o projeto com as configurações padrão**  <br>
-java -jar estoque-api-0.0.1.jar <br>
+`java -jar estoque-api-0.0.1.jar`
 Na configuração padrão: <br>
 _Banco de dados_: <br>
 O nome do banco (schema): db_estoque <br>
