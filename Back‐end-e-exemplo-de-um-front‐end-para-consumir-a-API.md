@@ -9,13 +9,13 @@ Esta pasta contem o script de banco de dados, arquivos jar para executar os proj
 Pelo prompt de comando execute o seguinte comando: <br>
 **Para executar o projeto com as configurações padrão:**  <br>
 `java -jar estoque-api-0.0.1.jar` <br>
-Na configuração padrão: <br>
-_Banco de dados_: <br>
-O nome do banco (schema): db_estoque <br>
-Usuário: root <br>
-Password: admin <br>
-_Porta do servidor_: <br>
-server.port=8081 <br><br>
+Na configuração padrão: <br><br>
+_**Banco de dados**_: <br>
+**O nome do banco (schema)**: db_estoque <br>
+**Usuário:** root <br>
+**Password:** admin <br><br>
+_**Porta do servidor**_: <br>
+**server.port**=8081 <br><br>
 
 Com essas configuração o servidor é executado com domínio localhost:8081 <br><br>
 
