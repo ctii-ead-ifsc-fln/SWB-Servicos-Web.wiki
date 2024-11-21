@@ -29,5 +29,31 @@ No local onde se encontra o arquivo **jar** digite a seguinte instrução: <br><
 No comando acima o servidor é iniciado na porta 9091 (_**server.port=9091**_) e são informadas as propriedades _**username=root**_ e _**password=admin**_ para acessar o banco de dados, onde, você deve informar o usuário e senha de acesso do seu servidor de banco de dados. Iniciar com suas próprias configurações é útil para iniciar o **back-end** de forma mais dinâmica.<br><br>
 
 ## Front-end
+[estoque-api-fron-end-app-0.0.1.jar](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/estoque-api-fron-end-app-0.0.1.jar)
+A aplicação **front-end** é um CRUD para cadastro de **Fornecedores**. Com o **back-end** executando, tudo o que precisamos é iniciar o server da aplicação **front-end**. Para isso, no prompt de comando, no local do arquivo **jar**, execute o seguinte comando: <br><br>
+
+**1) Para iniciar com a configuração padrão na porta 8080:** <br><br>
+`java -jar estoque-api-fron-end-app-0.0.1.jar` <br><br>
+
+**2) Para iniciar o servidor do **front-end** em outra porta:** <br><br>
+`java -jar estoque-api-fron-end-app-0.0.1.jar --server.port=9090` <br><br>
+
+No comando acima o server do **front-end** vai iniciar na porta **9090**.
+
+Com o server do **front-end** em execução, agora você pode iniciar as requisições para **CRUD de Fornecedores** a partir do seu navegador favorito. <br>
+**Formas de iniciar a aplicação no navegador:**
+**1) se você iniciou o server do **back-end** usando a porta padrão **8081**, basta requisitar na barra de endereço do seu navegador a seguinte URL: <br>
+`localhost:9090` <b> onde, 9090 é número da porta usada para iniciar o servidor do **front-end**, ou <br>
+`localhost:8080` <b> caso tenha iniciado o server na porta padrão.
+
+**2) Se você iniciou o server do **back-end** em outra porta que **não tenha sido a 8081**, será necessário indicar o domínio em um parâmetro na URL da requisição: <br>
+`http://localhost:9090/?API_BASE_URL=http://localhost:9091` <br><br>
+Onde API_BASE_URL é uma variável para indicar o domínio do servidor. <br><br>
+
+
+
+
+
+
 
 
