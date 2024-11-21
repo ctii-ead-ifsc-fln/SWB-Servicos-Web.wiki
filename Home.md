@@ -66,9 +66,9 @@ Aqui você encontra uma breve descrição de cada Projeto desenvolvido durante o
 
 ## Projetos back-end para expor a API e front-end para consumir - CRUD de Fornecedores
 [estoque-api-36-cors-config-back-end](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-36-cors-config-back-end) - Projeto back-end com configuração CORS para ser consumido por uma aplicação web (front-end) para CRUD de **Fornecedores**. CORS deve ser configurado para que a API possa responder requisições de aplicações (do navegador) originadas de um determinado número de porta (neste caso a 8080, considerando que a API está respondendo na 8081). A configuração foi realizada na classe **FornecedorController** (_@CrossOrigin(origins = "http://localhost:8080")_) e a classe **WebConfig** que foi implementada com a instrução _allowedOrigins("http://localhost:8080")_. <br>
-[estoque-api-37-front-end-app](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-37-front-end-app) - Projeto front-end desenvolvido no **STS** configurado para executar na porta **8080**. Os arquivos front (HTML, CSS e JS) estão na pasta _**static**_ do projeto.<br>
+[estoque-api-37-front-end-app](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-37-front-end-app) - Projeto front-end desenvolvido no **STS** configurado para executar na porta **8080**. Os arquivos front (HTML, CSS e JS) estão na pasta _**static**_ do projeto.<br><br>
 
-
-
+## Distribuição e implantação do projeto
+**[Na página seguinte](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki/Back%E2%80%90end-e-exemplo-de-um-front%E2%80%90end-para-consumir-a-API) você encontra os arquivos de distribuição e implantação dos projetos _back_end_ e _front-end_.** Você terá também instruções para executar o banco de dados, o back-end e front-end, além de orientações para explorar a **documentação** e os **endpoints** da API por meio do Swagger.<br>
 
 
