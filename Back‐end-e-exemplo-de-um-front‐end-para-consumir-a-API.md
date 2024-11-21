@@ -7,8 +7,8 @@ Esta pasta contem o script de banco de dados, arquivos jar para executar os proj
 ## Back-end
 [estoque-api-0.0.1.jar](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/estoque-api-0.0.1.jar) - Para executar o arquivo jar pelo prompt de comando é necessário ter o [Java instalado](http://) e as variáveis de ambiente para Java configuradas [Como configurar variáveis de ambiente para Java?](http://). <br>
 Pelo prompt de comando execute o seguinte comando: <br>
-**Para executar o projeto com as configurações padrão**  <br>
-`java -jar estoque-api-0.0.1.jar`
+**Para executar o projeto com as configurações padrão:**  <br>
+`java -jar estoque-api-0.0.1.jar` <br>
 Na configuração padrão: <br>
 _Banco de dados_: <br>
 O nome do banco (schema): db_estoque <br>
@@ -17,11 +17,12 @@ Password: admin <br>
 _Porta do servidor_: <br>
 server.port=8081 <br><br>
 
-Com essas configuração o servidor é executado com domínio localhost:8081 <br>
-**Passando argumentos para inicializar o servidor** <br>
-java -jar estoque-api-0.0.1.jar --spring.datasource.username=root --spring.datasource.password=admin --server.port=9091 <br>
+Com essas configuração o servidor é executado com domínio localhost:8081 <br><br>
 
-No comando acima o servidor é iniciado na porta 9091 e são informadas as propriedades _username_ e _password_ para acessar o banco de dados (útil se você usa outro usuário e senha para autenticar o acesso).<br>
+**Passando argumentos para inicializar o servidor** <br>
+`java -jar estoque-api-0.0.1.jar --spring.datasource.username=root --spring.datasource.password=admin --server.port=9091` <br>
+
+No comando acima o servidor é iniciado na porta 9091 _**server.port=9091**_ e são informadas as propriedades _**username=root**_ e _**password=admin**_ para acessar o banco de dados. Iniciar com suas próprias configurações é útil para iniciar o **back-end** de forma mais dinâmica.<br>
 
 ## Front-end
 
