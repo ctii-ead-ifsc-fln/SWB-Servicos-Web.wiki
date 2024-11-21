@@ -51,6 +51,13 @@ Com o server do **front-end** em execução, agora você pode iniciar as requisi
 Onde **API_BASE_URL** é uma variável para indicar o domínio do servidor. <br><br>
 
 
+## Usando Swagger para conhecer os endpoints da API
+Você pode usar **Swagger** para conhecer a documentação e os endpoints da API. Para isso no seu navegador, com o servidor **back-end** em execução, informe a seguinte URL: <br>
+
+`http://localhost:8081/swagger-ui/index.html` <br>
+Caso tenha iniciado o servidor em outra porta, substitua **8081** pelo número da porta escolhida para executar o server.<br>
+
+
 
 
 
