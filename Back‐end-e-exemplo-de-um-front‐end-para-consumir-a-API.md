@@ -1,5 +1,6 @@
-[Voltar para home](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki)
-[estoque-api-distribuicao-back-e-front-final](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-distribuicao-back-e-front-final)
+[Voltar para home](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/wiki) <br><br>
+
+**[estoque-api-distribuicao-back-e-front-final](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/tree/main/estoque-api-distribuicao-back-e-front-final)**
 Esta pasta contem o script de banco de dados, arquivos jar para executar os projetos back-end e front-end pelo prompt de comando.
 
 ## Script do banco de dados
