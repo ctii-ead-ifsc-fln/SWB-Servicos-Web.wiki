@@ -1,60 +1,54 @@
-@startuml
-'configuações de tamanho da imagem
-skinparam layout grid
-scale 1.0
-skinparam classWidth 250
-skinparam classHeight 150
+classDiagram
+    class Medico {
+        - String nome
+        - String cpf
+        - String especialidade
+        - String crm
+        + Medico(String nome, String cpf, String especialidade, String crm)
+        + getters
+    }
 
-' Configuração para estilo de visibilidade textual
-' set namespaceSeparator none
-skinparam classAttributeIconSize 0
+    class Paciente {
+        - String nome
+        - String cpf
+        - Endereco endereco
+        + Paciente(String nome, String cpf, String ruaEndereco, Cidade cidade)
+        + getters
+    }
 
-class Medico {
-    - nome : String
-    - cpf : String
-    - especialidade : String
-    - crm : String
-    '+ Medico(String nome, String cpf, String especialidade, String crm)
-    '+ getters()
-    + adicionar(Consulta consulta):void
-}
+    class Endereco {
+        - String rua
+        - Cidade cidade
+        + Endereco(String rua, Cidade cidade)
+        + getters
+    }
 
-class Paciente {
-    - nome : String
-    - cpf : String
-    '+ Paciente(String nome, String cpf, String ruaEndereco, Cidade cidade)
-    '+ getters()
-}
+    class Cidade {
+        - String nome
+        - String uf
+        + Cidade(String nome, String uf)
+        + getters
+    }
 
-class Endereco {
-    - rua : String
-    '+ Endereco(String rua, Cidade cidade)
-    '+ getters()
-}
+    class Consulta {
+        - String dataConsulta
+        - String horario
+        - Medico medico
+        - Paciente paciente
+        - Prioridade prioridade
+        + Consulta(String dataConsulta, String horario, Medico medico, Paciente paciente, Prioridade prioridade)
+        + getters
+    }
 
-class Cidade {
-    - nome : String
-    - uf : String
-    '+ Cidade(String nome, String uf)
-    '+ getters()
-}
+    class Prioridade {
+        <<enumeration>>
+        ALTA
+        MEDIA
+        BAIXA
+    }
 
-class Consulta {
-    - dataConsulta : String
-    - horario : String
-    '+ Consulta(String dataConsulta, String horario, Medico medico, Paciente paciente, Prioridade prioridade)
-    '+ getters()
-}
-
-enum Prioridade {
-    ALTA
-    MEDIA
-    BAIXA
-}
-
-Medico "1" -- "consultas 0..*" Consulta : " realiza"
-Consulta "0..*" --> "1" Paciente : " atende"
-Consulta --> Prioridade : " define"
-Paciente "1" *--> "1" Endereco : " possui"
-Endereco "1" --> "1" Cidade : " localizado em"
-@enduml
+    Medico "1" --> "0..*" Consulta : "realiza"
+    Paciente "1" --> "0..*" Consulta : "participa"
+    Consulta --> Prioridade : "define"
+    Paciente "1" *--> "1" Endereco : "possui"
+    Endereco "1" --> "1" Cidade : "localizado em"
