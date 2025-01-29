@@ -28,7 +28,8 @@ Com essas configuração o servidor é executado com domínio localhost:8081 <br
 No local onde se encontra o arquivo **jar** digite a seguinte instrução: <br><br>
 `java -jar estoque-api-0.0.1.jar --spring.datasource.username=root --spring.datasource.password=admin --server.port=9091` <br><br>
 
-No comando acima o servidor é iniciado na porta 9091 (_**server.port=9091**_) e são informadas as propriedades _**username=root**_ e _**password=admin**_ para acessar o banco de dados, onde, você deve informar o usuário e senha de acesso do seu servidor de banco de dados. Iniciar com suas próprias configurações é útil para iniciar o **back-end** de forma mais dinâmica.<br><br>
+No comando acima o servidor é iniciado na porta 9091 (_**server.port=9091**_) e são informadas as propriedades _**username=root**_ e _**password=admin**_ para acessar o banco de dados, onde, você deve informar o usuário e senha de acesso do seu servidor de banco de dados. **Atenção**, caso você não use senha para acessar o servidor de banco de dados, o parâmetro deverá ser informado mesmo assim, porém, sem valor: _**password=**_ <br>
+Iniciar com suas próprias configurações é útil para iniciar o **back-end** de forma mais dinâmica.<br><br>
 
 ## Front-end
 [estoque-api-fron-end-app-0.0.1.jar](https://github.com/ctii-ead-ifsc-fln/SWB-Servicos-Web/blob/main/estoque-api-distribuicao-back-e-front-final/estoque-api-fron-end-app-0.0.1.jar)
